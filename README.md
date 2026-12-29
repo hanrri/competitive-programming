@@ -20,7 +20,7 @@ Este repositório é um registro honesto do caminho, não só uma vitrine. Cada 
 ## Soluções
 
 <!-- indice:inicio -->
-**118 soluções**: 2 aceitas no juiz, 61 passam nos exemplos do enunciado.
+**124 soluções**: 7 aceitas no juiz, 61 passam nos exemplos do enunciado.
 
 ### Maratona de Programação da SBC
 
@@ -198,6 +198,19 @@ Este repositório é um registro honesto do caminho, não só uma vitrine. Cada 
 | :--- | :--- | :--- |
 | [(não identificado) equação x² + √x = C](curso-maratona/lista2/a.cpp) | Busca binária em long double sobre x em [1, 1e11] para resolver x² + √x = C. | 🔴 incompleto |
 
+### Codeforces
+
+**`2301-good-bye-2026/`**
+
+| Problema | Ideia | Status |
+| :--- | :--- | :--- |
+| [A: Deletion Game](codeforces/2301-good-bye-2026/a-deletion-game.cpp) | marca as somas de todos os pares (inclusive um elemento com ele mesmo) e conta quantos elementos são iguais a alguma dessas somas, O(n²). | ✅ aceito (Codeforces 2301A) |
+| [B: Eating Contest](codeforces/2301-good-bye-2026/b-eating-contest.cpp) | Alice ganha se a posição inicial está na borda ou se n·m é par; senão, ganha Bob. | ✅ aceito (Codeforces 2301B) |
+| [C: Learning Bitwise Operations](codeforces/2301-good-bye-2026/c-learning-bitwise-operations.cpp) | guloso do bit mais alto ao mais baixo: mantém o bit na máscara se ao menos k números ficam iguais sob ela; senão, soma o bit à resposta. | ✅ aceito (Codeforces 2301C) |
+| [D: Blackboards](codeforces/2301-good-bye-2026/d-blackboards.cpp) | ordena os dois quadros em ordem decrescente e testa, com somas de prefixo, as combinações de tamanhos i e i±1, ficando com a maior. | ✅ aceito (Codeforces 2301D) |
+| [D: Blackboards (versão 2)](codeforces/2301-good-bye-2026/d-blackboards-v2.cpp) | primeira tentativa, gulosa: sempre tira o maior valor atual entre os dois quadros. Não é ótimo. | 🟠 falha no exemplo |
+| [E: Mooclear War](codeforces/2301-good-bye-2026/e-mooclear-war.cpp) | Dijkstra com várias origens (os vértices de valor máximo M, com distância 0) e relaxamento max(d+1, M-a[v]); a resposta é a maior distância. | ✅ aceito (Codeforces 2301E) |
+
 ### Avulsos
 
 | Problema | Ideia | Status |
@@ -272,6 +285,7 @@ O `testar.sh` compila cada arquivo (`g++ -std=c++17 -O2`, ou `gcc` para `.c`), r
 ├── ufpi-topicos/                   disciplina Tópicos em Programação (competições, aulas e provas)
 ├── obi/                            Olimpíada Brasileira de Informática
 ├── curso-maratona/                 listas de um curso preparatório
+├── codeforces/<id>-<rodada>/       rodadas do Codeforces
 ├── iniciante/noic/                 primeiros exercícios (curso do NOIC)
 ├── avulsos/                        problemas soltos e rascunhos
 └── <pasta>/exemplos/<nome>.in/.out entradas e saídas dos enunciados
